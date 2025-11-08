@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "475579861623",
+    "project_id": "fbtestauth-c5643",
+    "storage_bucket": "fbtestauth-c5643.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475579861623:android:6df429b6529c7479bc5472",
+        "android_client_info": {
+          "package_name": "com.example.fbtestauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyrrj0Q_h-ymoCGgjUNQhh2N-Kiv0orG0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475579861623:android:d05af68d2da01bfebc5472",
+        "android_client_info": {
+          "package_name": "com.example.fbtestauth2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyrrj0Q_h-ymoCGgjUNQhh2N-Kiv0orG0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
